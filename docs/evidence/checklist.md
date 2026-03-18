@@ -9,7 +9,7 @@ This checklist can be used to gauge progress towards different levels of success
 ### Program Functionality
 
 The game functions correctly and meets the specification:
-- [ ] The game is **playable**
+- [x] The game is **playable**
 - [ ] The **instructions** for the game are available in-game
 - [ ] **Two players** can play
 - [ ] Player **names** are used to identify each player
